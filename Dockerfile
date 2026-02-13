@@ -31,4 +31,6 @@ COPY ./docker/_main.py /app
 RUN pip install --no-cache-dir gunicorn uvicorn[standard] nonebot2
 COPY . /app/
 
+RUN pip install --no-cache-dir -e .
+
 CMD ["/start.sh"]
