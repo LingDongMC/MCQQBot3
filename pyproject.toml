@@ -23,3 +23,7 @@ nonebot-plugin-mcqq = ["nonebot_plugin_mcqq"]
 "@local" = []
 nonebot-adapter-minecraft = [{name = "Minecraft", module_name = "nonebot.adapters.minecraft"}]
 nonebot-adapter-onebot = [{name = "OneBot V11", module_name = "nonebot.adapters.onebot.v11"}]
+
+[tool.setuptools]
+py-modules = []
+packages = []
